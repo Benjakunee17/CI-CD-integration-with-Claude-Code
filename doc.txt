@@ -1,0 +1,3 @@
+
+claude setup-token
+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
